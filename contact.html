@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us | Cultre Boat Creative Studio</title>
+  <meta name="description" content="Start a brand strategy, PR, celebrity sourcing, or social media project with Cultre Boat in New Delhi, India." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <!-- Sticky Accessible Header (Fixes mobile top overlap bug) -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-link" aria-label="Cultre Boat Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#e2b87b" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="5" r="2.2"></circle>
+            <path d="M12 7.2V21"></path>
+            <path d="M5 13a7 7 0 0 0 14 0"></path>
+            <path d="M8 10h8"></path>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">Cultre Boat</span>
+          <span class="brand-tagline">Brand · PR · Digital</span>
+        </span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="index.html#services" class="nav-link">Services</a>
+        <a href="index.html#work" class="nav-link">Selected Work</a>
+        <a href="index.html#process" class="nav-link">Our Studio</a>
+        <a href="contact.html" class="btn btn-primary btn-sm">Start a Project</a>
+      </nav>
+
+      <button type="button" class="mobile-toggle" id="mobile-toggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-drawer">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <line x1="4" y1="7" x2="20" y2="7"></line>
+          <line x1="4" y1="12" x2="20" y2="12"></line>
+          <line x1="4" y1="17" x2="20" y2="17"></line>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <nav id="mobile-drawer" class="mobile-drawer" aria-label="Mobile navigation">
+    <a href="index.html">Home</a>
+    <a href="index.html#services">Services &amp; Capabilities</a>
+    <a href="index.html#work">Selected Work</a>
+    <a href="index.html#process">Our Studio &amp; Process</a>
+    <a href="contact.html" class="btn btn-primary">Start a Project</a>
+  </nav>
+
+  <main>
+    <section class="contact-hero">
+      <div class="container contact-grid">
+        <!-- Studio Info Column -->
+        <div>
+          <span class="eyebrow">Start a Conversation</span>
+          <h1 class="display-title" style="font-size: clamp(2.2rem, 4.2vw, 3.4rem);">
+            Tell us about your project and let&rsquo;s build your <em>brand story.</em>
+          </h1>
+          <p style="color: var(--text-secondary); margin: 16px 0 0;">
+            Whether you are launching a new luxury label, scaling social storytelling, or planning celebrity &amp; editorial PR, share a quick brief and our Delhi studio team will respond within 24 hours.
+          </p>
+
+          <div class="contact-info-card">
+            <div>
+              <div class="info-row-label">Our Studio</div>
+              <div class="info-row-val">New Delhi, India</div>
+            </div>
+            <div>
+              <div class="info-row-label">Direct Email</div>
+              <a href="mailto:sanya@cultreboat.com" class="info-row-val">sanya@cultreboat.com</a>
+            </div>
+            <div>
+              <div class="info-row-label">Follow Cultre Boat</div>
+              <div class="social-row" style="margin-top: 8px;">
+                <a href="https://www.instagram.com/cultreboat/" target="_blank" rel="noopener noreferrer" class="social-chip" aria-label="Cultre Boat on Instagram">Instagram</a>
+                <a href="https://www.linkedin.com/company/cultre-boat" target="_blank" rel="noopener noreferrer" class="social-chip" aria-label="Cultre Boat on LinkedIn">LinkedIn</a>
+                <a href="https://www.facebook.com/CultreBoat/" target="_blank" rel="noopener noreferrer" class="social-chip" aria-label="Cultre Boat on Facebook">Facebook</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Smart Inquiry Form Column -->
+        <div class="contact-form-card">
+          <form id="contact-form" novalidate>
+            <div class="form-group">
+              <span class="form-label">Services Interested In (select one or more)</span>
+              <div class="chip-group" id="service-chips" role="group" aria-label="Services interested in">
+                <button type="button" class="select-chip selected" data-service="Brand Design">Brand Design</button>
+                <button type="button" class="select-chip" data-service="PR &amp; Celebrity">PR &amp; Celebrity</button>
+                <button type="button" class="select-chip" data-service="Social &amp; Digital">Social &amp; Digital</button>
+                <button type="button" class="select-chip" data-service="Full Studio Retainer">Full Studio Retainer</button>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <span class="form-label">Estimated Monthly / Project Budget</span>
+              <div class="chip-group" id="budget-chips" role="group" aria-label="Estimated budget">
+                <button type="button" class="select-chip" data-budget="Under ₹1L">Under ₹1L</button>
+                <button type="button" class="select-chip selected" data-budget="₹1L – ₹3L">₹1L – ₹3L</button>
+                <button type="button" class="select-chip" data-budget="₹3L – ₹6L">₹3L – ₹6L</button>
+                <button type="button" class="select-chip" data-budget="₹6L+ Retainer">₹6L+ Retainer</button>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label" for="full-name">Full Name *</label>
+                <input id="full-name" name="name" type="text" class="form-input" placeholder="Your full name" required />
+                <div id="err-name" class="form-error">Please enter your name.</div>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="work-email">Email ID *</label>
+                <input id="work-email" name="email" type="email" class="form-input" placeholder="you@brand.com" required />
+                <div id="err-email" class="form-error">Please enter a valid email address.</div>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label" for="contact-phone">Contact Number</label>
+                <input id="contact-phone" name="phone" type="tel" class="form-input" placeholder="+91 98765 43210" />
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="brand-handle">Brand / Website / Instagram</label>
+                <input id="brand-handle" name="brand" type="text" class="form-input" placeholder="@yourbrand" />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="project-brief">Describe Your Project *</label>
+              <textarea id="project-brief" name="brief" rows="4" class="form-textarea" placeholder="Tell us about your brand, launch timeline, and what you need..." required></textarea>
+              <div id="err-brief" class="form-error">Please share a short summary of your project.</div>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="width: 100%;">Send Project Inquiry</button>
+
+            <div id="form-success" class="form-success" role="status" aria-live="polite">
+              <strong style="color: var(--status-success);">Brief received — thank you!</strong>
+              <p id="form-success-details" style="margin: 6px 0 0; font-size: 0.88rem; color: var(--text-secondary);"></p>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quick FAQ Section -->
+    <section class="section-tight" style="padding-top: 0;">
+      <div class="container">
+        <div class="section-header" style="margin-bottom: 24px;">
+          <div>
+            <span class="eyebrow">Working Together</span>
+            <h2>Common Questions</h2>
+          </div>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item open">
+            <button type="button" class="faq-trigger" aria-expanded="true">
+              <span>Do you work with brands outside Delhi?</span>
+              <span aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer">
+              Yes. While our studio and shoot production hub are based in New Delhi, we collaborate with fashion, beauty, luxury, and lifestyle brands across Mumbai, Jaipur, Bengaluru, and international markets.
+            </div>
+          </div>
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>Can we engage Cultre Boat for PR or Social independently?</span>
+              <span aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer">
+              Yes—brands can start with a focused pillar (Brand Design, PR &amp; Celebrity Sourcing, or Social Management) or combine all three into a unified monthly retainer.
+            </div>
+          </div>
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>How quickly can a new campaign kick off?</span>
+              <span aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer">
+              Discovery calls happen within 24–48 hours of inquiry, and most brand strategy or monthly PR/social engagements kick off within 7–10 days.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Global Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <a href="index.html" class="brand-link" style="margin-bottom: 12px;">
+            <span class="brand-name">Cultre Boat</span>
+          </a>
+          <p style="color: var(--text-muted); font-size: 0.9rem; max-width: 320px; margin: 0;">
+            Creative studio in New Delhi specializing in brand strategy, luxury PR, celebrity sourcing, and digital creation.
+          </p>
+        </div>
+        <div class="footer-col">
+          <h3>Navigation</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="index.html#services">Services</a></li>
+            <li><a href="index.html#work">Selected Work</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Connect</h3>
+          <ul class="footer-links">
+            <li>New Delhi, India</li>
+            <li><a href="mailto:sanya@cultreboat.com">sanya@cultreboat.com</a></li>
+            <li><a href="https://www.instagram.com/cultreboat/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+            <li><a href="https://www.linkedin.com/company/cultre-boat" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Cultre Boat. All rights reserved.</span>
+        <span>Rebuilt for clarity, responsiveness &amp; accessibility.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

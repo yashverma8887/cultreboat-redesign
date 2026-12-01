@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cultre Boat | Creative Studio for Brand Strategy, PR &amp; Digital Creation</title>
+  <meta name="description" content="Cultre Boat is a Delhi-based creative studio specializing in brand strategy, luxury PR, celebrity sourcing, and social media creation for 50+ fashion and lifestyle brands." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <!-- Sticky Accessible Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-link" aria-label="Cultre Boat Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#e2b87b" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="5" r="2.2"></circle>
+            <path d="M12 7.2V21"></path>
+            <path d="M5 13a7 7 0 0 0 14 0"></path>
+            <path d="M8 10h8"></path>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">Cultre Boat</span>
+          <span class="brand-tagline">Brand · PR · Digital</span>
+        </span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="index.html" class="nav-link active">Home</a>
+        <a href="#services" class="nav-link">Services</a>
+        <a href="#work" class="nav-link">Selected Work</a>
+        <a href="#process" class="nav-link">Our Studio</a>
+        <a href="contact.html" class="btn btn-primary btn-sm">Start a Project</a>
+      </nav>
+
+      <button type="button" class="mobile-toggle" id="mobile-toggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-drawer">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <line x1="4" y1="7" x2="20" y2="7"></line>
+          <line x1="4" y1="12" x2="20" y2="12"></line>
+          <line x1="4" y1="17" x2="20" y2="17"></line>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <nav id="mobile-drawer" class="mobile-drawer" aria-label="Mobile navigation">
+    <a href="index.html">Home</a>
+    <a href="#services">Services &amp; Capabilities</a>
+    <a href="#work">Selected Work</a>
+    <a href="#process">Our Studio &amp; Process</a>
+    <a href="contact.html" class="btn btn-primary">Start a Project</a>
+  </nav>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">Creative Studio · New Delhi, India</span>
+          <h1 class="display-title hero-title">
+            Everybody loves a good story. <em>We build, style, and amplify yours.</em>
+          </h1>
+          <p class="hero-lead">
+            We partner with fashion, luxury, beauty, and lifestyle brands to craft cohesive identities, drive celebrity &amp; editorial PR, and turn social feeds into cultural touchpoints.
+          </p>
+          <div class="hero-actions">
+            <a href="contact.html" class="btn btn-primary">Book a Discovery Call</a>
+            <a href="#work" class="btn btn-outline">Explore Case Studies</a>
+          </div>
+          <div class="hero-metrics" aria-label="Studio credentials">
+            <div>
+              <div class="metric-val">10+</div>
+              <div class="metric-label">Years shaping luxury &amp; D2C brands</div>
+            </div>
+            <div>
+              <div class="metric-val">50+</div>
+              <div class="metric-label">Fashion, beauty &amp; lifestyle clients</div>
+            </div>
+            <div>
+              <div class="metric-val">3</div>
+              <div class="metric-label">Integrated studio pillars</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Interactive Hero Editorial Showcase -->
+        <div class="hero-visual">
+          <div class="hero-frame">
+            <img id="hero-showcase-img" src="assets/images/hero-editorial.jpg" alt="Indian luxury couture editorial campaign photographed in warm sandstone courtyard light" />
+            <div class="hero-caption">
+              <div>
+                <div id="hero-caption-tag" class="hero-caption-tag">Brand &amp; Editorial Direction</div>
+                <div id="hero-caption-title" class="hero-caption-title">Heritage Couture Campaign · Delhi</div>
+              </div>
+              <a href="#work" class="btn btn-outline btn-sm">View Work</a>
+            </div>
+          </div>
+
+          <div class="hero-switcher" role="group" aria-label="Preview studio disciplines">
+            <button type="button" class="hero-thumb-btn active" data-hero-key="design">
+              <strong>01. Design</strong><br />Identity &amp; Lookbooks
+            </button>
+            <button type="button" class="hero-thumb-btn" data-hero-key="pr">
+              <strong>02. PR</strong><br />Celebrity &amp; Press
+            </button>
+            <button type="button" class="hero-thumb-btn" data-hero-key="social">
+              <strong>03. Social</strong><br />Reels &amp; Campaigns
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Client Trust Marquee -->
+    <section class="marquee-band" aria-label="Trusted brands">
+      <div class="marquee-track">
+        <div class="marquee-item">Pernia&rsquo;s Pop-Up Shop<span>✦</span></div>
+        <div class="marquee-item">Gazal Gupta<span>✦</span></div>
+        <div class="marquee-item">Vasansi Jaipur<span>✦</span></div>
+        <div class="marquee-item">Dayal Opticals<span>✦</span></div>
+        <div class="marquee-item">Dmodot<span>✦</span></div>
+        <div class="marquee-item">House of Vian<span>✦</span></div>
+        <div class="marquee-item">Zevar by Geeta<span>✦</span></div>
+        <div class="marquee-item">Tarini Vij<span>✦</span></div>
+        <div class="marquee-item">House of Kalindi<span>✦</span></div>
+        <!-- Duplicate for seamless loop -->
+        <div class="marquee-item" aria-hidden="true">Pernia&rsquo;s Pop-Up Shop<span>✦</span></div>
+        <div class="marquee-item" aria-hidden="true">Gazal Gupta<span>✦</span></div>
+        <div class="marquee-item" aria-hidden="true">Vasansi Jaipur<span>✦</span></div>
+        <div class="marquee-item" aria-hidden="true">Dayal Opticals<span>✦</span></div>
+        <div class="marquee-item" aria-hidden="true">Dmodot<span>✦</span></div>
+        <div class="marquee-item" aria-hidden="true">House of Vian<span>✦</span></div>
+        <div class="marquee-item" aria-hidden="true">Zevar by Geeta<span>✦</span></div>
+        <div class="marquee-item" aria-hidden="true">Tarini Vij<span>✦</span></div>
+        <div class="marquee-item" aria-hidden="true">House of Kalindi<span>✦</span></div>
+      </div>
+    </section>
+
+    <!-- Interactive Services Explorer -->
+    <section id="services" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Capabilities</span>
+            <h2>Three disciplines, one cohesive voice.</h2>
+            <p class="section-sub">Explore how our design, PR, and social specialists work together from concept shoot to cultural launch.</p>
+          </div>
+
+          <div class="pillar-tabs" role="tablist" aria-label="Studio services">
+            <button type="button" class="pillar-tab active" role="tab" aria-selected="true" data-pillar="design">01 Design</button>
+            <button type="button" class="pillar-tab" role="tab" aria-selected="false" data-pillar="pr">02 PR &amp; Celebrity</button>
+            <button type="button" class="pillar-tab" role="tab" aria-selected="false" data-pillar="social">03 Social &amp; Digital</button>
+          </div>
+        </div>
+
+        <div class="pillar-panel" role="tabpanel">
+          <div>
+            <span id="pillar-eyebrow" class="eyebrow">Decoding Branding</span>
+            <h3 id="pillar-title" class="display-title" style="font-size: clamp(1.6rem, 2.8vw, 2.25rem);">
+              Brand Identity, Visual Systems &amp; Tone of Voice
+            </h3>
+            <p id="pillar-desc" style="color: var(--text-secondary); margin: 14px 0 0;">
+              We craft tactile brand worlds—from typography and packaging to lookbook art direction—so luxury and D2C labels command attention across every touchpoint.
+            </p>
+            <ul id="pillar-list" class="pillar-list">
+              <li>Brand Strategy &amp; Positioning</li>
+              <li>Visual Identity &amp; Typography</li>
+              <li>Editorial Lookbook Art Direction</li>
+              <li>Packaging &amp; Print Collateral</li>
+            </ul>
+            <a id="pillar-cta" href="contact.html?service=Brand+Design" class="btn btn-primary btn-sm">
+              Inquire About Design &rarr;
+            </a>
+          </div>
+          <div class="pillar-media">
+            <img id="pillar-img" src="assets/images/case-pr.jpg" alt="Editorial brand strategy moodboard with deckled lookbook, fabric swatches, and brass pen" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Filterable Case Studies -->
+    <section id="work" class="section" style="padding-top: 16px;">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Selected Work</span>
+            <h2>Campaigns built to be remembered.</h2>
+            <p class="section-sub">Filter by discipline or open any case study to inspect deliverables, creative direction, and campaign impact.</p>
+          </div>
+
+          <div class="filter-pills" role="group" aria-label="Filter case studies by category">
+            <button type="button" class="filter-pill active" data-filter="all">All Work</button>
+            <button type="button" class="filter-pill" data-filter="fashion">Fashion</button>
+            <button type="button" class="filter-pill" data-filter="pr">PR &amp; Celebrity</button>
+            <button type="button" class="filter-pill" data-filter="luxury">Luxury &amp; Eyewear</button>
+            <button type="button" class="filter-pill" data-filter="lifestyle">Lifestyle</button>
+          </div>
+        </div>
+
+        <div class="cases-grid" id="cases-grid">
+          <article class="case-card" data-category="fashion">
+            <div class="case-thumb">
+              <img src="assets/images/case-fashion.jpg" alt="Indian bridal couture campaign framed by crimson velvet curtains" loading="lazy" />
+              <span class="case-badge">Fashion · Social &amp; Shoot Direction</span>
+            </div>
+            <div class="case-body">
+              <h3>Pernia&rsquo;s Pop-Up Shop</h3>
+              <p>Festive &amp; bridal digital campaign architecture, designer spotlight reels, and seasonal editorial storytelling across high-intent fashion drops.</p>
+              <div class="case-footer">
+                <span class="case-impact">Multi-season creative partner</span>
+                <button type="button" class="case-open-btn" data-case-id="pernia">Open Case Study &rarr;</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="case-card" data-category="pr">
+            <div class="case-thumb">
+              <img src="assets/images/case-pr.jpg" alt="Luxury PR moodboard with editorial spreads and tactile fabric swatches" loading="lazy" />
+              <span class="case-badge">PR &amp; Celebrity Sourcing</span>
+            </div>
+            <div class="case-body">
+              <h3>Gazal Gupta Couture</h3>
+              <p>High-visibility celebrity wardrobe placements, stylist pull coordination, and sustained editorial coverage in leading Indian fashion publications.</p>
+              <div class="case-footer">
+                <span class="case-impact">National press &amp; celebrity features</span>
+                <button type="button" class="case-open-btn" data-case-id="gazal">Open Case Study &rarr;</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="case-card" data-category="luxury">
+            <div class="case-thumb">
+              <img src="assets/images/case-eyewear.jpg" alt="Tortoise-shell luxury sunglasses on travertine stone in warm sunlight" loading="lazy" />
+              <span class="case-badge">Luxury &amp; Eyewear</span>
+            </div>
+            <div class="case-body">
+              <h3>Dayal Opticals</h3>
+              <p>Modernizing a heritage luxury eyewear retailer through curated creator collaborations, visual grid curation, and seasonal campaign launches.</p>
+              <div class="case-footer">
+                <span class="case-impact">Elevated digital brand positioning</span>
+                <button type="button" class="case-open-btn" data-case-id="dayal">Open Case Study &rarr;</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="case-card" data-category="lifestyle">
+            <div class="case-thumb">
+              <img src="assets/images/case-footwear.jpg" alt="Handcrafted espresso leather loafers on dark architectural stone steps" loading="lazy" />
+              <span class="case-badge">Lifestyle &amp; D2C</span>
+            </div>
+            <div class="case-body">
+              <h3>Dmodot</h3>
+              <p>Craftsmanship-led visual storytelling, product launch calendars, and community-first social content for bespoke Indian leather footwear.</p>
+              <div class="case-footer">
+                <span class="case-impact">Cohesive D2C storytelling</span>
+                <button type="button" class="case-open-btn" data-case-id="dmodot">Open Case Study &rarr;</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Studio Process & Behind the Scenes -->
+    <section id="process" class="section" style="padding-top: 16px;">
+      <div class="container" style="display: grid; gap: 36px;">
+        <div class="pillar-panel">
+          <div class="pillar-media">
+            <img src="assets/images/studio-bts.jpg" alt="Cultre Boat creative directors and stylists reviewing lookbook layouts on set" loading="lazy" />
+          </div>
+          <div>
+            <span class="eyebrow">Inside Our Studio</span>
+            <h2 class="display-title" style="font-size: clamp(1.8rem, 3vw, 2.5rem);">
+              Marketers, copywriters, thinkers &amp; visual designers under one roof.
+            </h2>
+            <p style="color: var(--text-secondary); margin: 14px 0 22px;">
+              We work closely with founders and creative heads from the first moodboard to launch day—combining editorial taste with sharp commercial strategy.
+            </p>
+            <a href="contact.html" class="btn btn-outline btn-sm">Work With Our Team</a>
+          </div>
+        </div>
+
+        <div class="process-grid" aria-label="Four-step studio process">
+          <div class="process-card">
+            <div class="process-num">01</div>
+            <h3>Decode the Brand</h3>
+            <p>Audit category positioning, audience culture, and white space before a single pixel or pitch goes out.</p>
+          </div>
+          <div class="process-card">
+            <div class="process-num">02</div>
+            <h3>Shape the Identity</h3>
+            <p>Define visual codes, verbal tone, and editorial direction tailored for luxury and lifestyle buyers.</p>
+          </div>
+          <div class="process-card">
+            <div class="process-num">03</div>
+            <h3>Create Across Media</h3>
+            <p>Produce shoots, social narratives, stylist pulls, and digital experiences with a unified aesthetic.</p>
+          </div>
+          <div class="process-card">
+            <div class="process-num">04</div>
+            <h3>Amplify &amp; Grow</h3>
+            <p>Scale reach through celebrity seeding, media placements, and consistent social momentum.</p>
+          </div>
+        </div>
+
+        <!-- Bottom Conversion Banner -->
+        <div class="cta-banner">
+          <div>
+            <h2>Ready to build your brand&rsquo;s next chapter?</h2>
+            <p>Tell us about your upcoming collection, rebrand, or PR launch—we&rsquo;ll reply within 24 hours.</p>
+          </div>
+          <a href="contact.html" class="btn btn-primary">Start a Project &rarr;</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Global Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <a href="index.html" class="brand-link" style="margin-bottom: 12px;">
+            <span class="brand-name">Cultre Boat</span>
+          </a>
+          <p style="color: var(--text-muted); font-size: 0.9rem; max-width: 320px; margin: 0;">
+            Creative studio in New Delhi specializing in brand strategy, luxury PR, celebrity sourcing, and digital creation.
+          </p>
+        </div>
+        <div class="footer-col">
+          <h3>Navigation</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#work">Selected Work</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Connect</h3>
+          <ul class="footer-links">
+            <li>New Delhi, India</li>
+            <li><a href="mailto:sanya@cultreboat.com">sanya@cultreboat.com</a></li>
+            <li><a href="https://www.instagram.com/cultreboat/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+            <li><a href="https://www.linkedin.com/company/cultre-boat" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Cultre Boat. All rights reserved.</span>
+        <span>Rebuilt for clarity, responsiveness &amp; accessibility.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Accessible Case Study Lightbox Modal -->
+  <div id="case-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-dialog">
+      <div class="modal-media">
+        <img id="modal-img" src="" alt="" />
+        <button type="button" id="modal-close" class="modal-close" aria-label="Close case study">&times;</button>
+      </div>
+      <div class="modal-body">
+        <span id="modal-eyebrow" class="eyebrow">Case Study</span>
+        <h3 id="modal-title" class="display-title" style="font-size: 2rem;"></h3>
+        <p id="modal-summary" style="color: var(--text-secondary); margin: 12px 0 18px;"></p>
+        <div style="display: grid; gap: 10px; padding: 14px; border-radius: 12px; background: var(--bg-surface); border: 1px solid var(--border-subtle);">
+          <div style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--accent-gold); font-weight: 600;">Deliverables &amp; Scope</div>
+          <div id="modal-scope" style="font-size: 0.92rem; color: var(--text-primary);"></div>
+        </div>
+        <div class="modal-nav">
+          <div style="display: flex; gap: 8px;">
+            <button type="button" id="modal-prev" class="btn btn-outline btn-sm">&larr; Prev</button>
+            <button type="button" id="modal-next" class="btn btn-outline btn-sm">Next &rarr;</button>
+          </div>
+          <a id="modal-cta" href="contact.html" class="btn btn-primary btn-sm">Request Similar Campaign</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
