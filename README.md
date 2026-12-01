@@ -1,4 +1,4 @@
-# Cultre Boat — Website Redesign (Task 1)
+# Cultre Boat — Website Redesign 
 
 Rebuilt **2 core pages** of [cultreboat.com](https://cultreboat.com) (`index.html` and `contact.html`) as a fast, accessible, responsive studio experience using semantic HTML5, CSS3, and modular Vanilla JavaScript.
 
